@@ -1,0 +1,31 @@
+{
+  "name": "youtube-ads-optimizer-skills",
+  "displayName": "YouTube Ads Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "20 recommendation-only YouTube Ads optimization skills for objectives, formats, creative, budget, attribution, reporting and QA. No live account or campaign changes.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "YouTube Ads",
+    "Google Ads",
+    "video advertising",
+    "Demand Gen",
+    "Shorts ads",
+    "paid video",
+    "creative testing",
+    "campaign optimization",
+    "CPV",
+    "conversion tracking",
+    "attribution",
+    "budget pacing",
+    "reporting",
+    "marketing analytics",
+    "Automations.app"
+  ]
+}
